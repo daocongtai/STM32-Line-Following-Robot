@@ -1,6 +1,6 @@
 # STM32 line-following delivery robot
 
-**[Demo video · 2 min](https://chatgpt.com/library?file_id=libfile_f9cca3000f6c8191937a692696827ba6&account_id=personal) · [Project report](https://chatgpt.com/library?file_id=libfile_bf09d0567d288191bb8d0ebd1393e6a4&account_id=personal) · [Tiếng Việt](README.vi.md) · [Trial data](trials.csv)**
+**[Demo video · 2 min](https://github.com/daocongtai/STM32-Line-Following-Robot/releases/download/demo-v1/STM32-Robot-Demo.mp4) · [Project report](https://github.com/daocongtai/STM32-Line-Following-Robot/releases/download/demo-v1/STM32-Robot-Report.pdf) · [Tiếng Việt](README.vi.md) · [Trial data](trials.csv)**
 
 The robot follows a black line to a loading point, carries a red or blue block around a bend, and takes one of two branches at the fork. Two STM32F103C8T6 boards split the work. One estimates where the line is, and the other controls the two drive wheels.
 
@@ -45,6 +45,6 @@ The team recorded these runs in Table 7.1 on page 68 of the report. Trials 7 and
 
 - [master.c](master.c) and [slave.c](slave.c) are the application entry points for **two separate boards**. Each belongs in its own project's `Core/Src/main.c`. The original filenames were `main.c` and `main.c_Slave.txt`.
 - A complete build requires the STM32 project configuration, board headers, peripheral initialization support, HAL/CMSIS, startup code and linker script. These were unavailable. This archive has not been rebuilt or flashed.
-- [Engineering notes in Vietnamese](README.vi.md) cover pin assignments, timing, missing color acquisition and bench checks. The original MP4 and PDF are stored in the owner’s private ChatGPT Library. The media links require the owner’s account. The [STM32-Line-Following-Robot.zip](https://chatgpt.com/library?file_id=libfile_8184514a46ac81918cd2224c63959471&account_id=personal) backup includes both files.
+- [Engineering notes in Vietnamese](README.vi.md) cover pin assignments, timing, missing color acquisition and bench checks. Download the MP4 and PDF separately from [Release demo-v1](https://github.com/daocongtai/STM32-Line-Following-Robot/releases/tag/demo-v1). GitHub’s source ZIP contains the code, notes, route diagram and trial data.
 
 The original report contains team members' student IDs. Keep this archive private.
