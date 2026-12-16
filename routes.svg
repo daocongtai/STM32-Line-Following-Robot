@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="368" viewBox="0 0 1080 368" role="img" aria-labelledby="title desc">
+<title id="title">Two delivery routes in the recorded demo</title>
+<desc id="desc">The robot starts at the lower right and moves left to collect cargo. After the bend, the blue cargo follows the upper branch and red cargo follows the middle branch. Schematic only.</desc>
+<rect width="1080" height="368" rx="18" fill="#0b2030"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="46" y="48" fill="#91e2cf" font-size="18" letter-spacing="3" font-weight="700">DEMO  /  DELIVERY ROUTES</text>
+<text x="1031" y="48" text-anchor="end" fill="#bbcad3" font-size="17">Schematic · camera view</text>
+<g stroke-width="11" stroke-linecap="round" fill="none">
+<path d="M823 290H195C38 290 38 155 195 155H330" stroke="#dbe5ec"/>
+<path d="M330 155C460 155 445 93 580 93H823" stroke="#53b8ff"/>
+<path d="M330 155C460 155 445 205 580 205H823" stroke="#ff806d"/>
+</g>
+<g fill="#dbe5ec"><path d="M575 290l24 -15v30zM90 194l-17 24 30 4z"/><circle cx="823" cy="290" r="11"/></g>
+<path d="M700 93l-24 -15v30z" fill="#53b8ff"/><path d="M700 205l-24 -15v30z" fill="#ff806d"/>
+<rect x="810" y="80" width="26" height="26" rx="5" fill="#53b8ff"/><rect x="810" y="192" width="26" height="26" rx="5" fill="#ff806d"/>
+<circle cx="330" cy="155" r="10" fill="#0b2030" stroke="#fafafa" stroke-width="4"/>
+<rect x="254" y="273" width="34" height="34" rx="7" fill="#91e2cf" stroke="#0b2030" stroke-width="4"/>
+<g font-size="22" font-weight="700" fill="#f5f9fb"><text x="865" y="100">Blue cargo</text><text x="865" y="212">Red cargo</text><text x="865" y="297">Start</text></g>
+<g font-size="18" fill="#bbcad3"><text x="865" y="126">01:45–02:00</text><text x="865" y="238">00:42–00:54</text><text x="330" y="126" text-anchor="middle">Fork</text><text x="271" y="339" text-anchor="middle">Load cargo</text></g>
+</g></svg>
