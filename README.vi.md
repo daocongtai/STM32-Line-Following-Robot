@@ -1,6 +1,6 @@
 # Xe dò line vận chuyển hàng theo màu
 
-[English](README.md) · [Video gốc](https://chatgpt.com/library?file_id=libfile_f9cca3000f6c8191937a692696827ba6&account_id=personal) · [Thuyết minh](https://chatgpt.com/library?file_id=libfile_bf09d0567d288191bb8d0ebd1393e6a4&account_id=personal) · [Dữ liệu 20 lượt chạy](trials.csv)
+[English](README.md) · [Video gốc](https://github.com/daocongtai/STM32-Line-Following-Robot/releases/download/demo-v1/STM32-Robot-Demo.mp4) · [Thuyết minh](https://github.com/daocongtai/STM32-Line-Following-Robot/releases/download/demo-v1/STM32-Robot-Report.pdf) · [Dữ liệu 20 lượt chạy](trials.csv)
 
 Đồ án Thiết kế hệ thống cơ điện tử, Trường Đại học Bách khoa – ĐHQG TP.HCM, tháng 5/2025. Nhóm có bốn thành viên. Đào Công Tài tham gia viết chương trình C để đọc cảm biến, truyền dữ liệu giữa hai bo mạch và điều khiển xe bám đường, rẽ hướng và giữ tốc độ bánh xe.
 
@@ -68,4 +68,4 @@ Hai file C là hai chương trình riêng cho hai STM32F103C8T6. Cần khôi ph�
 - [ ] Đo tín hiệu TCS3200 với khối đỏ, khối xanh và khi không có hàng. Lưu mẫu dưới nhiều điều kiện sáng trước khi thay cờ xanh cố định bằng kết quả phân loại.
 - [ ] Thử lại từng tuyến, ghi riêng màu dự đoán, nhánh thực tế, thời gian và kết quả để phân biệt lỗi nhận màu với lỗi bám đường.
 
-Bản PDF gốc chứa họ tên và mã số sinh viên của nhóm. Giữ kho ở chế độ riêng tư. Video và báo cáo gốc được lưu trong thư viện ChatGPT riêng của chủ kho. Để tải cả hai cùng mã nguồn, mở [STM32-Line-Following-Robot.zip](https://chatgpt.com/library?file_id=libfile_8184514a46ac81918cd2224c63959471&account_id=personal) bằng tài khoản của chủ kho.
+Bản PDF gốc chứa họ tên và mã số sinh viên của nhóm. Giữ kho ở chế độ riêng tư. Bạn có thể tải video MP4 và báo cáo PDF ở mục **Assets** của [bản phát hành demo-v1](https://github.com/daocongtai/STM32-Line-Following-Robot/releases/tag/demo-v1). File ZIP mã nguồn của GitHub bao gồm code, hướng dẫn, sơ đồ đường chạy và bảng kết quả.
